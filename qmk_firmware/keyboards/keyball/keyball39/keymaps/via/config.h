@@ -38,13 +38,20 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 //#define POINTING_DEVICE_AUTO_MOUSE_ENABLE
 //#define AUTO_MOUSE_DEFAULT_LAYER 1
 
-// Configure the global tapping term (default: 200ms)
+// Tap-hold settings ported from the moNa2 ZMK config.
+// Per-key values live in keymap.c (get_tapping_term, get_quick_tap_term, ...).
 #define TAPPING_TERM 200
-// Allow tapping term per keys
 #define TAPPING_TERM_PER_KEY
-// Define double tap auto repeat
-#define QUICK_TAP_TERM 120
-// Allow preffered hold per key
+#define QUICK_TAP_TERM 175
+#define QUICK_TAP_TERM_PER_KEY
+#define PERMISSIVE_HOLD_PER_KEY
 #define HOLD_ON_OTHER_KEY_PRESS_PER_KEY
+
+// Achordion: require-prior-idle-ms for the home-row mods.
+#define ACHORDION_STREAK
+
+// Combos
+#define COMBO_TERM 50
+
 // Both shift turn on caps word
 #define BOTH_SHIFTS_TURNS_ON_CAPS_WORD
